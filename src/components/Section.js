@@ -40,8 +40,14 @@ export default class Section extends React.Component {
                     xtraClassName,
                 )}
             >
-                <div className={mergeClassNames(BulmaCSS.columns)}>
-                    <div className={mergeClassNames(BulmaCSS['is-full'], BulmaCSS.column)}>
+                <div className={mergeClassNames(BulmaCSS.columns, Styles.printBlock)}>
+                    <div
+                        className={mergeClassNames(
+                            BulmaCSS['is-full'],
+                            BulmaCSS.column,
+                            Styles.printBlock,
+                        )}
+                    >
                         <h4
                             className={mergeClassNames(
                                 BulmaCSS.title,

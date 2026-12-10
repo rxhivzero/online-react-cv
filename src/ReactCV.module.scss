@@ -152,6 +152,110 @@ hr {
 }
 
 @media print {
+    @page {
+        margin: 12mm 10mm;
+    }
+
+    :global(html),
+    :global(body),
+    :global(#root) {
+        background: white !important;
+        height: auto !important;
+        min-height: 0 !important;
+        overflow: visible !important;
+    }
+
+    // 以根字級縮小列印版面（zoom 會讓 Chrome 多出空白頁）
+    :global(html) {
+        font-size: 13.5px !important;
+    }
+
+    .appContainer {
+    }
+
+    .project-group > :first-child,
+    .project-group > hr {
+        break-after: avoid;
+    }
+
+    .tagsList {
+        break-inside: avoid;
+    }
+
+    // flex 容器內 Chrome 的分頁控制不穩定，列印時改為 block
+    .printBlock {
+        display: block !important;
+    }
+
+    // Chrome 常忽略 break-after: avoid；用不佔版面的預留高度讓標題不會落在頁尾
+    .sectionTitle,
+    .project-group > :first-child {
+        break-inside: avoid;
+
+        &::after {
+            content: '';
+            display: block;
+            height: 140px;
+            margin-bottom: -140px;
+        }
+    }
+
+    // 最後一個區塊不預留、去掉尾端留白，避免多出空白頁
+    .sectionContainer:last-child .sectionTitle::after {
+        display: none;
+    }
+
+    .appContainer,
+    .cvContainer,
+    .sectionContainer:last-child,
+    .sectionContainer:last-child :global(.columns),
+    .sectionContainer:last-child :global(.column) {
+        margin-bottom: 0 !important;
+        padding-bottom: 0 !important;
+    }
+
+    .sectionContainer:last-child :last-child {
+        margin-bottom: 0 !important;
+        padding-bottom: 0 !important;
+    }
+
+    // 專案經歷從新頁開始
+    .printNewPage {
+        break-before: page;
+    }
+
+    * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .toolBar {
+        display: none !important;
+    }
+
+    .cvContainer {
+        box-shadow: none;
+        padding: 0;
+    }
+
+    .descriptionList li {
+        break-inside: avoid;
+    }
+
+    // 長的經歷項目允許跨頁，但標題不要和內容分開
+    .printItem {
+        break-inside: auto;
+    }
+
+    .printItem h5,
+    .printItem h6,
+    .sectionTitle,
+    .sectionTitle + hr,
+    .sectionContent,
+    .descriptionSummary {
+        break-after: avoid;
+    }
+
     .sectionContainer {
         padding: 0px;
         margin: 0px;

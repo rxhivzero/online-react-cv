@@ -19,9 +19,9 @@ const componentMap = {
 };
 
 const ReactCV = ({ t, i18n, personalData, sections }) => {
-    const handleDownload = () => {
-        window.open('https://drive.google.com/drive/folders/1yMFVwBS40M-GtcfLoaEO2qyMLd1nEVJY');
-    };
+    // PDF 由 scripts/build-pdf.js 於 build 時產生在 docs/ 下
+    const pdfLang = i18n.language === 'zh-TW' ? 'zh-TW' : 'en';
+    const pdfName = `Kai_Shih_Resume_${pdfLang}.pdf`;
 
     const handleLanguageChange = () => {
         const newLang = i18n.language === 'zh-TW' ? 'en' : 'zh-TW';
@@ -35,10 +35,14 @@ const ReactCV = ({ t, i18n, personalData, sections }) => {
     return (
         <section className={Styles.appContainer}>
             <div className={Styles.toolBar}>
-                <div className={Styles.download} onClick={handleDownload}>
+                <a
+                    className={Styles.download}
+                    href={`${process.env.PUBLIC_URL}/${pdfName}`}
+                    download={pdfName}
+                >
                     <FontAwesomeIcon icon={faDownload} className={Styles.downloadIcon} />
                     <div className={Styles.downloadText}>{t('download')}</div>
-                </div>
+                </a>
                 <div className={Styles.language} onClick={handleLanguageChange}>
                     <FontAwesomeIcon icon={faLanguage} />
                 </div>

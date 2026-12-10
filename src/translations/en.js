@@ -12,7 +12,6 @@ const en = {
                 { type: 'phone', value: '0955506959' },
                 { type: 'location', value: 'Taipei, Taiwan' },
                 { type: 'github', value: 'https://github.com/rxhivzero' },
-                { type: 'download', value: 'https://reurl.cc/dXdY3V' },
                 // { type: 'website', value: 'https://github.com/rxhivzero' },
                 // { type: 'linkedin', value: 'linkedin.com/in/notexists' },
                 // { type: 'twitter', value: 'twitter.com/404' },
@@ -50,7 +49,7 @@ const en = {
                         datesBetween: '2021.02 - 2024.11',
                         descriptionTags: ['React', 'React Native', 'Vue', 'Flutter'],
                         description:
-                            'Built web apps with React and mobile apps with React Native.\nDeveloped cross-platform apps (iOS, Android, Web) with Flutter.\nBuilt marketing and brand sites with Vue.\nShipped a Bitcoin wallet and a gaming platform (web and app).',
+                            'Built web and mobile apps for a Bitcoin wallet and a gaming platform, switching between React, React Native, Flutter and Vue as each product required while keeping quality and delivery speed consistent across platforms.\nUbit Bitcoin wallet: built a crypto payment wallet in Flutter from a single codebase for iOS, Android and web, covering send and receive, QR code payments, multi-currency support with live exchange rates, and KYC identity verification.\nGaming platform: built the web version in React and the iOS / Android apps in React Native, with third-party payment integration.\nMarketing & brand sites: built product landing pages and brand websites in Vue.\nPerformance & quality: owned frontend performance tuning and cross-platform compatibility testing.\nTech: React, React Native, Flutter (Dart), Vue.',
                     },
                     {
                         title: 'Frontend Lead',
@@ -60,7 +59,7 @@ const en = {
                         datesBetween: '2020.03 - 2020.11',
                         descriptionTags: ['React', 'Vue'],
                         description:
-                            'Led a frontend team of 5-8 engineers building an online learning platform and its admin dashboard, including course listings, crowdfunding and checkout flows.\nOwned code review and set frontend development standards (code style, component conventions, Git workflow).\nDrove frontend architecture and technical decisions across React and Vue projects.',
+                            'Led a frontend team of 5-8 engineers building the [Teaches](https://teaches.cc/) online learning platform and its admin dashboard, and drove frontend architecture and technical decisions.\nTeam leadership: assigned tasks, owned code review and set frontend development standards (code style, component conventions, Git workflow).\nLearning platform: course listings, course crowdfunding and checkout flows.\nAdmin dashboard: course, user and order management.\nFrontend architecture: designed the React and Vue project architecture and unified components and workflows.\nTech: React, Vue.',
                     },
                     {
                         title: 'Senior Frontend Engineer',
@@ -70,7 +69,7 @@ const en = {
                         datesBetween: '2018.03 - 2020.03',
                         descriptionTags: ['React', 'React Native'],
                         description:
-                            'Built mobile apps with React Native and web apps with React.\nDeveloped health tracking, real-time messaging, photo and video community, and e-commerce features.\nHandled App Store and Google Play releases, CodePush updates, and WeChat Pay / ECPay payment integration.',
+                            'Built the apps and web for a health and nutrition coaching platform, including Cofit, CofitPro (for dietitians), My Fitness Factory and a social commerce app.\nMobile apps: built iOS / Android apps in React Native and owned App Store and Google Play releases and CodePush updates.\nWeb: built web apps in React.\nHealth & community: health tracking and data management, real-time messaging, and a photo and video community.\nCommerce & payments: built e-commerce features and integrated WeChat Pay and ECPay, including payment error handling.\nTech: React, React Native.',
                     },
                     {
                         title: 'Senior Frontend Engineer',
@@ -80,7 +79,7 @@ const en = {
                         datesBetween: '2017.02 - 2018.02',
                         descriptionTags: ['React', 'React Native', 'Node.js'],
                         description:
-                            'Built mobile apps with React Native and web apps with React for a Cambodian exchange.\nDeveloped securities, options and cryptocurrency trading features.\nImplemented technical analysis charts and real-time quotes and trading over WebSocket.',
+                            'Built web and mobile trading platforms for a Cambodian exchange, covering securities, options and cryptocurrency trading.\nTrading app: built iOS / Android apps in React Native.\nWeb trading platform: built the web version in React.\nTrading features: order placement and trading flows for securities, options and cryptocurrency.\nReal-time market data: real-time quotes and order placement over WebSocket, plus technical analysis charts.\nTech: React, React Native, Node.js.',
                     },
                     {
                         title: 'Software Engineer',
@@ -90,7 +89,7 @@ const en = {
                         datesBetween: '2015.06 - 2017.02',
                         descriptionTags: ['React', 'Node.js'],
                         description:
-                            'Built web apps with React and backend systems with Node.js; mobile apps used WebView.\nDeveloped securities and options trading and stock data analysis features.',
+                            'Built web and back-office systems for brokerage trading platforms, including E.SUN Securities smart order and SinoPac Securities mobile trading.\nTrading frontend: built web apps in React, embedded in mobile apps via WebView.\nBack office: built backend services in Node.js.\nTrading & analytics: securities and options trading, plus stock data analysis and charts.\nTech: React, Node.js.',
                     },
                     {
                         title: 'Software Engineer',
@@ -100,7 +99,7 @@ const en = {
                         datesBetween: '2014.10 - 2015.05',
                         descriptionTags: ['Angular', 'Node.js'],
                         description:
-                            'Built the frontend with Angular and the backend with Node.js and PHP.\nDeveloped the front end and admin system of a NAS digital signage product.',
+                            'Built the front end and admin system of a NAS digital signage product, covering signage design, content management and remote control.\nFrontend: built the signage front end and admin console in Angular.\nBackend: built backend services in Node.js and PHP.\nSystem integration: integrated with the NAS system to control signage content remotely.\nTech: Angular, Node.js, PHP.',
                     },
                 ],
             },
@@ -138,7 +137,7 @@ const en = {
                                 title: 'Physical AI Vulnerability Database',
                                 projectUrl:
                                     'https://robotichackingcommunity.com/physical-ai-vulnerability-database.html',
-                                description: 'Search and filter explorer for vulnerability records',
+                                description: 'Catalog of Physical AI vulnerabilities',
                             },
                         ],
                     },
@@ -149,12 +148,12 @@ const en = {
                             {
                                 title: 'Ubit Bitcoin wallet',
                                 projectUrl: 'https://ubitme.com/',
-                                description: 'Flutter',
+                                description: 'Crypto payment wallet: send / receive, QR payments, multi-currency with exchange rates, KYC; Flutter, cross-platform (iOS / Android / web)',
                             },
                             {
                                 title: 'Gaming platform (web and app)',
                                 // projectUrl: 'https://www.maike2020.com/wap/',
-                                description: 'React, React Native',
+                                description: 'Web in React, iOS / Android apps in React Native; third-party payment integration',
                             },
                             // {
                             //     title: '博貓遊戲APP',

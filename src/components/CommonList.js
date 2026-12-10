@@ -94,7 +94,7 @@ export default class CommonList extends React.Component {
                                 key={index}
                                 className={mergeClassNames(
                                     BulmaCSS.content,
-                                    Styles.avoidBreakingOnPrint,
+                                    Styles.printItem,
                                 )}
                             >
                                 <div

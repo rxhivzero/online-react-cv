@@ -10,7 +10,12 @@ export default class ProjectsList extends React.Component {
         const { title, description, icon, groups } = this.props;
 
         return (
-            <Section title={title} content={description} icon={icon}>
+            <Section
+                title={title}
+                content={description}
+                icon={icon}
+                xtraClassName={Styles.printNewPage}
+            >
                 <div className={mergeClassNames(BulmaCSS.container, BulmaCSS['is-medium'])}>
                     {groups.map((group, index) => {
                         const { sectionHeader, description, items } = group;
@@ -21,7 +26,7 @@ export default class ProjectsList extends React.Component {
                                 className={mergeClassNames(
                                     BulmaCSS.container,
                                     'project-group-external',
-                                    Styles.avoidBreakingOnPrint,
+                                    Styles.printItem,
                                     Styles['project-group'],
                                 )}
                             >
