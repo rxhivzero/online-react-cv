@@ -58,7 +58,7 @@ const tw = {
                         datesBetween: '2021.02 - 2024.11',
                         descriptionTags: ['React', 'React Native', 'Vue', 'Flutter'],
                         description:
-                            '參與比特幣錢包與遊戲平台的 Web 與 App 開發，依產品需求在 React、React Native、Flutter、Vue 等技術棧間切換，兼顧多平台的開發品質與效率。\n比特幣錢包 Ubit：以 Flutter 開發加密貨幣支付錢包，一套程式碼同時支援 iOS、Android 與 Web；功能涵蓋收付款、QR Code 掃碼支付、多幣種與即時匯率，以及 KYC 身分驗證流程。\n遊戲平台：以 React 開發 Web 版、React Native 開發 iOS／Android App，並整合第三方支付。\n行銷與品牌網站：以 Vue 開發產品行銷頁與品牌網站。\n效能與品質：負責前端效能最佳化與跨平台相容性測試。\n技術：React、React Native、Flutter（Dart）、Vue。',
+                            '參與[比特幣錢包 Ubit](https://ubitme.com/)與遊戲平台的 Web 與 App 開發，依產品需求在 React、React Native、Flutter、Vue 等技術棧間切換，兼顧多平台的開發品質與效率。\n比特幣錢包 Ubit：以 Flutter 開發加密貨幣支付錢包，一套程式碼同時支援 iOS、Android 與 Web；功能涵蓋收付款、QR Code 掃碼支付、多幣種與即時匯率，以及 KYC 身分驗證流程。\n遊戲平台：以 React 開發 Web 版、React Native 開發 iOS／Android App，並整合第三方支付。\n行銷與品牌網站：以 Vue 開發產品行銷頁與品牌網站。\n效能與品質：負責前端效能最佳化與跨平台相容性測試。\n技術：React、React Native、Flutter（Dart）、Vue。',
                     },
                     {
                         title: '前端主管',
@@ -68,7 +68,7 @@ const tw = {
                         datesBetween: '2020.03 - 2020.11',
                         descriptionTags: ['React', 'Vue'],
                         description:
-                            '帶領 5~8 人前端團隊，負責 [Teaches 趣開課](https://teaches.cc/)線上教學平台的前台與管理後台，主導前端架構設計與技術決策。\n團隊管理：分配開發任務、負責 Code Review，並制定前端開發規範（程式風格、元件規範、Git 流程）。\n教學平台前台：課程展示、開課募資與購課付款流程。\n管理後台：課程、使用者與訂單管理。\n前端架構：規劃 React 與 Vue 專案架構，統一元件與開發流程。\n技術：React、Vue。',
+                            '帶領 5~8 人前端團隊，負責 [Teaches 趣開課](https://teaches.cc/)線上教學平台的前台與[管理後台](https://teaches.cc/admin/login)，主導前端架構設計與技術決策。\n團隊管理：分配開發任務、負責 Code Review，並制定前端開發規範（程式風格、元件規範、Git 流程）。\n教學平台前台：課程展示、開課募資與購課付款流程。\n管理後台：課程、使用者與訂單管理。\n前端架構：規劃 React 與 Vue 專案架構，統一元件與開發流程。\n技術：React、Vue。',
                     },
                     {
                         title: '資深前端工程師',
@@ -78,7 +78,7 @@ const tw = {
                         datesBetween: '2018.03 - 2020.03',
                         descriptionTags: ['React', 'React Native'],
                         description:
-                            '開發健康管理與營養諮詢平台的 App 與 Web，產品包含 Cofit 我的專屬營養師、CofitPro 營養師專用版、我的健身工廠與社交電商 App。\n行動 App：以 React Native 開發 iOS／Android 雙平台 App，負責 App Store 與 Google Play 上架及 CodePush 熱更新。\nWeb：以 React 開發 Web 應用。\n健康與社群功能：健康紀錄與數據管理、即時訊息、照片與影片社群。\n電商與金流：開發電商功能，串接微信支付與綠界金流並處理付款錯誤。\n技術：React、React Native。',
+                            '開發健康管理與營養諮詢平台的 App 與 Web，產品包含 [Cofit 我的專屬營養師](https://apps.apple.com/tw/app/cofit-%E6%88%91%E7%9A%84%E5%B0%88%E5%B1%AC%E7%87%9F%E9%A4%8A%E5%B8%AB/id1062498342)、[CofitPro 營養師專用版](https://apps.apple.com/tw/app/cofitpro-%E7%87%9F%E9%A4%8A%E5%B8%AB%E5%B0%88%E7%94%A8%E7%89%88/id1081798576)、[我的健身工廠](https://apps.apple.com/tw/app/%E6%88%91%E7%9A%84%E5%81%A5%E8%BA%AB%E5%B7%A5%E5%BB%A0-my-fitness-factory/id1452984430)與[社交電商 App](https://apps.apple.com/cn/app/%E5%AE%89%E6%8D%B7%E8%8E%89%E5%A8%9C/id1479806602)。\n行動 App：以 React Native 開發 iOS／Android 雙平台 App，負責 App Store 與 Google Play 上架及 CodePush 熱更新。\nWeb：以 React 開發 Web 應用。\n健康與社群功能：健康紀錄與數據管理、即時訊息、照片與影片社群。\n電商與金流：開發電商功能，串接微信支付與綠界金流並處理付款錯誤。\n技術：React、React Native。',
                     },
                     {
                         title: '資深前端工程師',
@@ -98,7 +98,7 @@ const tw = {
                         datesBetween: '2015.06 - 2017.02',
                         descriptionTags: ['React', 'Node.js'],
                         description:
-                            '為券商開發證券交易平台的 Web 與後台系統，專案包含玉山證券智慧下單與永豐證券行動下單。\n交易前端：以 React 開發 Web，App 端以 WebView 嵌入。\n後台系統：以 Node.js 開發後台服務。\n交易與分析：證券與期權交易功能，以及股票資料分析與圖表呈現。\n技術：React、Node.js。',
+                            '為券商開發證券交易平台的 Web 與後台系統，專案包含[玉山證券智慧下單](https://www.esunsec.com.tw/event/smart-intro/index.html)與[永豐證券行動下單](https://www.sinotrade.com.tw/ec/20161006/index.html)。\n交易前端：以 React 開發 Web，App 端以 WebView 嵌入。\n後台系統：以 Node.js 開發後台服務。\n交易與分析：證券與期權交易功能，以及股票資料分析與圖表呈現。\n技術：React、Node.js。',
                     },
                     {
                         title: '軟體研發工程師',

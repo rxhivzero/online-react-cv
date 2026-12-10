@@ -58,7 +58,7 @@ const en = {
                         datesBetween: '2021.02 - 2024.11',
                         descriptionTags: ['React', 'React Native', 'Vue', 'Flutter'],
                         description:
-                            'Built web and mobile apps for a Bitcoin wallet and a gaming platform, switching between React, React Native, Flutter and Vue as each product required while keeping quality and delivery speed consistent across platforms.\nUbit Bitcoin wallet: built a crypto payment wallet in Flutter from a single codebase for iOS, Android and web, covering send and receive, QR code payments, multi-currency support with live exchange rates, and KYC identity verification.\nGaming platform: built the web version in React and the iOS / Android apps in React Native, with third-party payment integration.\nMarketing & brand sites: built product landing pages and brand websites in Vue.\nPerformance & quality: owned frontend performance tuning and cross-platform compatibility testing.\nTech: React, React Native, Flutter (Dart), Vue.',
+                            'Built web and mobile apps for the [Ubit Bitcoin wallet](https://ubitme.com/) and a gaming platform, switching between React, React Native, Flutter and Vue as each product required while keeping quality and delivery speed consistent across platforms.\nUbit Bitcoin wallet: built a crypto payment wallet in Flutter from a single codebase for iOS, Android and web, covering send and receive, QR code payments, multi-currency support with live exchange rates, and KYC identity verification.\nGaming platform: built the web version in React and the iOS / Android apps in React Native, with third-party payment integration.\nMarketing & brand sites: built product landing pages and brand websites in Vue.\nPerformance & quality: owned frontend performance tuning and cross-platform compatibility testing.\nTech: React, React Native, Flutter (Dart), Vue.',
                     },
                     {
                         title: 'Frontend Lead',
@@ -68,7 +68,7 @@ const en = {
                         datesBetween: '2020.03 - 2020.11',
                         descriptionTags: ['React', 'Vue'],
                         description:
-                            'Led a frontend team of 5-8 engineers building the [Teaches](https://teaches.cc/) online learning platform and its admin dashboard, and drove frontend architecture and technical decisions.\nTeam leadership: assigned tasks, owned code review and set frontend development standards (code style, component conventions, Git workflow).\nLearning platform: course listings, course crowdfunding and checkout flows.\nAdmin dashboard: course, user and order management.\nFrontend architecture: designed the React and Vue project architecture and unified components and workflows.\nTech: React, Vue.',
+                            'Led a frontend team of 5-8 engineers building the [Teaches](https://teaches.cc/) online learning platform and its [admin dashboard](https://teaches.cc/admin/login), and drove frontend architecture and technical decisions.\nTeam leadership: assigned tasks, owned code review and set frontend development standards (code style, component conventions, Git workflow).\nLearning platform: course listings, course crowdfunding and checkout flows.\nAdmin dashboard: course, user and order management.\nFrontend architecture: designed the React and Vue project architecture and unified components and workflows.\nTech: React, Vue.',
                     },
                     {
                         title: 'Senior Frontend Engineer',
@@ -78,7 +78,7 @@ const en = {
                         datesBetween: '2018.03 - 2020.03',
                         descriptionTags: ['React', 'React Native'],
                         description:
-                            'Built the apps and web for a health and nutrition coaching platform, including Cofit, CofitPro (for dietitians), My Fitness Factory and a social commerce app.\nMobile apps: built iOS / Android apps in React Native and owned App Store and Google Play releases and CodePush updates.\nWeb: built web apps in React.\nHealth & community: health tracking and data management, real-time messaging, and a photo and video community.\nCommerce & payments: built e-commerce features and integrated WeChat Pay and ECPay, including payment error handling.\nTech: React, React Native.',
+                            'Built the apps and web for a health and nutrition coaching platform, including [Cofit](https://apps.apple.com/tw/app/cofit-%E6%88%91%E7%9A%84%E5%B0%88%E5%B1%AC%E7%87%9F%E9%A4%8A%E5%B8%AB/id1062498342), [CofitPro](https://apps.apple.com/tw/app/cofitpro-%E7%87%9F%E9%A4%8A%E5%B8%AB%E5%B0%88%E7%94%A8%E7%89%88/id1081798576) (for dietitians), [My Fitness Factory](https://apps.apple.com/tw/app/%E6%88%91%E7%9A%84%E5%81%A5%E8%BA%AB%E5%B7%A5%E5%BB%A0-my-fitness-factory/id1452984430) and a [social commerce app](https://apps.apple.com/cn/app/%E5%AE%89%E6%8D%B7%E8%8E%89%E5%A8%9C/id1479806602).\nMobile apps: built iOS / Android apps in React Native and owned App Store and Google Play releases and CodePush updates.\nWeb: built web apps in React.\nHealth & community: health tracking and data management, real-time messaging, and a photo and video community.\nCommerce & payments: built e-commerce features and integrated WeChat Pay and ECPay, including payment error handling.\nTech: React, React Native.',
                     },
                     {
                         title: 'Senior Frontend Engineer',
@@ -98,7 +98,7 @@ const en = {
                         datesBetween: '2015.06 - 2017.02',
                         descriptionTags: ['React', 'Node.js'],
                         description:
-                            'Built web and back-office systems for brokerage trading platforms, including E.SUN Securities smart order and SinoPac Securities mobile trading.\nTrading frontend: built web apps in React, embedded in mobile apps via WebView.\nBack office: built backend services in Node.js.\nTrading & analytics: securities and options trading, plus stock data analysis and charts.\nTech: React, Node.js.',
+                            'Built web and back-office systems for brokerage trading platforms, including [E.SUN Securities smart order](https://www.esunsec.com.tw/event/smart-intro/index.html) and [SinoPac Securities mobile trading](https://www.sinotrade.com.tw/ec/20161006/index.html).\nTrading frontend: built web apps in React, embedded in mobile apps via WebView.\nBack office: built backend services in Node.js.\nTrading & analytics: securities and options trading, plus stock data analysis and charts.\nTech: React, Node.js.',
                     },
                     {
                         title: 'Software Engineer',
