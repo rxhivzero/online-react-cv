@@ -1,16 +1,16 @@
 import image from 'image.png';
 
-const tw = {
+const en = {
     download: 'Download',
     cvData: {
         personalData: {
             name: '施凱中 Kai',
-            title: 'Senior Frontend Developer',
+            title: 'Senior Full Stack Engineer',
             image: image,
             contacts: [
                 { type: 'email', value: 'rxhivzero@gmail.com' },
                 { type: 'phone', value: '0955506959' },
-                { type: 'location', value: 'Taipei' },
+                { type: 'location', value: 'Taipei, Taiwan' },
                 { type: 'github', value: 'https://github.com/rxhivzero' },
                 { type: 'download', value: 'https://reurl.cc/dXdY3V' },
                 // { type: 'website', value: 'https://github.com/rxhivzero' },
@@ -21,98 +21,140 @@ const tw = {
         sections: [
             {
                 type: 'text',
-                title: 'Profile',
+                title: 'Summary',
                 content:
-                    'javascript、React、React Native、Vue、Flutter、Node.js\n Front-end Web, Mobile App development',
+                    'Senior full stack engineer with 12+ years of experience building web and mobile applications.\nCore stack: React, Node.js, C# .NET, PostgreSQL and AWS, with hands-on experience in Vue, React Native and Flutter.\nCurrently focused on AI agent automation, SEO/GEO optimization and large-scale website migration.',
                 icon: 'usertie',
             },
             {
                 type: 'experiences-list',
-                title: 'Experiences',
+                title: 'Experience',
                 description: '',
                 icon: 'archive',
                 items: [
                     {
-                        title: 'Senior Frontend Developer',
-                        company: '安璞資訊 Amber NetWork',
+                        title: 'Senior Full Stack Engineer',
+                        company: 'VicOne (a Trend Micro subsidiary)',
+                        companyWebSite: 'https://vicone.com/',
+                        companyMeta: '',
+                        datesBetween: '2025.12 - Present',
+                        descriptionTags: ['React', 'TypeScript', 'Node.js', 'C# .NET', 'PostgreSQL', 'AWS', 'Eleventy', 'MCP'],
+                        description:
+                            'Full stack development and operation of the VicOne corporate website and the LAB R7 website for VicOne, a Trend Micro subsidiary. Led the migration from the legacy ASP.NET / SQL Server site to an in-house CMS and static site architecture, and contributed to the automotive & Physical AI cloud security platform.\nIn-house multilingual CMS: built with React, Node.js / Express and PostgreSQL; supports English, Chinese and Japanese and manages articles, tags, authors, partners, resources and 301 redirects, with one back office serving both VicOne and LAB R7.\nAI & GEO: built an MCP server so AI agents can read and edit articles directly; added pre-save SEO/GEO checks and AI-source labeling for articles; llms.txt and JSON-LD structured data are managed from the back office.\nStatic site & automated publishing: Eleventy generates a ~1,200-page trilingual site; a one-click build in the back office runs EventBridge → Lambda → an EKS build job and deploys to S3 / Amplify.\nBuild performance: cut full builds from 18s to 6s, shrank the Docker image npm layer from 352 MB to about 30 MB, and consolidated CI jobs to reduce queue time.\nSite audit & migration: built a site-audit tool that checks 301/404 responses and redirect chains; planned a three-phase migration (content → core pages → full site) from SQL Server to PostgreSQL, coordinating engineering, marketing and localization teams.\nAlso: set up GitHub Actions deployment for the legacy ASP.NET (C#) site; contributed to the xNexus product frontend (React, TypeScript, Nx monorepo); built the Robotic Hacking Community website and its Physical AI vulnerability database explorer.\nTech: React, TypeScript, Eleventy, Node.js, C# ASP.NET, PostgreSQL, AWS (EKS, Lambda, EventBridge, S3, Amplify), Terraform, Helm, Docker, GitHub Actions, MCP, Claude Code, plus Python and Go for tooling.',
+                    },
+                    {
+                        title: 'Senior Frontend Engineer',
+                        company: 'Amber Network',
                         companyWebSite: '',
                         companyMeta: '',
                         datesBetween: '2021.02 - 2024.11',
                         descriptionTags: ['React', 'React Native', 'Vue', 'Flutter'],
                         description:
-                            'The main developments include the Bitcoin wallet,Game WEB and app',
+                            'Built web apps with React and mobile apps with React Native.\nDeveloped cross-platform apps (iOS, Android, Web) with Flutter.\nBuilt marketing and brand sites with Vue.\nMain products: a Bitcoin wallet and a gaming platform (web and app).',
                     },
                     {
-                        title: 'Frontend Leader',
-                        company: 'Teaches趣開課',
+                        title: 'Frontend Lead',
+                        company: 'Teaches',
                         companyWebSite: 'https://teaches.cc/',
                         companyMeta: '',
                         datesBetween: '2020.03 - 2020.11',
                         descriptionTags: ['React', 'Vue'],
                         description:
-                            'Main develop Teaching application platform, online courses, fundraising for users to purchase courses\nIncluding front desk and user management backend',
+                            'Led a frontend team of 5-8 engineers building an online learning platform and its admin dashboard, including course listings, crowdfunding and checkout flows.\nOwned code review and set frontend development standards (code style, component conventions, Git workflow).\nDrove frontend architecture and technical decisions across React and Vue projects.',
                     },
                     {
-                        title: 'Senior Frontend Developer',
-                        company: 'Cofit群健科技',
+                        title: 'Senior Frontend Engineer',
+                        company: 'Cofit',
                         companyWebSite: 'https://events.cofit.me/cofitme',
                         companyMeta: '',
                         datesBetween: '2018.03 - 2020.03',
                         descriptionTags: ['React', 'React Native'],
                         description:
-                            'Use React Native develop app and React develop Web\nmain develop health records, instant messages, photos, video communities, e-commerce and other functions\nIncludes Apple, Google dual platform listing, CodePush update',
+                            'Built mobile apps with React Native and web apps with React.\nDeveloped health tracking, real-time messaging, photo and video community, and e-commerce features.\nHandled App Store and Google Play releases, CodePush updates, and WeChat Pay / ECPay payment integration.',
                     },
                     {
-                        title: 'Senior Frontend Developer',
+                        title: 'Senior Frontend Engineer',
                         company: '邦南國際',
                         companyWebSite: '',
                         companyMeta: '',
-                        datesBetween: '2017.03 - 2018.02',
+                        datesBetween: '2017.02 - 2018.02',
                         descriptionTags: ['React', 'React Native', 'Node.js'],
                         description:
-                            'Use React Native develop app and React  develop Web\nmain develop Cambodia Exchange securities, options trading, virtual currency trading and other functions\nInclude stock technical analysis, charts, socket real-time quotes and transactions',
+                            'Built mobile apps with React Native and web apps with React for a Cambodian exchange.\nDeveloped securities, options and cryptocurrency trading features.\nImplemented technical analysis charts and real-time quotes and trading over WebSocket.',
                     },
                     {
-                        title: 'Software Developer',
-                        company: 'Mitake三竹資訊',
+                        title: 'Software Engineer',
+                        company: 'Mitake Information',
                         companyWebSite: 'https://www.mitake.com.tw/',
                         companyMeta: '',
                         datesBetween: '2015.06 - 2017.02',
                         descriptionTags: ['React', 'Node.js'],
                         description:
-                            'Use React  develop Web and node.js develop back-end system, the App part uses Web View\nmain develop functions such as securities, options trading, stock data analysis, etc.',
+                            'Built web apps with React and backend systems with Node.js; mobile apps used WebView.\nDeveloped securities and options trading and stock data analysis features.',
                     },
                     {
-                        title: 'Software Developer',
-                        company: 'QNAP威聯通科技',
+                        title: 'Software Engineer',
+                        company: 'QNAP Systems',
                         companyWebSite: 'https://www.qnap.com',
                         companyMeta: '',
                         datesBetween: '2014.10 - 2015.05',
                         descriptionTags: ['Angular', 'Node.js'],
                         description:
-                            'Use Angular  develop Web and Node.js、PHP develop\nmain develop Nas digital signage system',
+                            'Built the frontend with Angular and the backend with Node.js and PHP.\nDeveloped the front end and admin system of a NAS digital signage product.',
                     },
                 ],
             },
             {
                 type: 'projects-list',
-                title: 'Projects list',
-                description: 'Online project',
+                title: 'Projects',
+                description: 'Live projects',
                 icon: 'tasks',
                 groups: [
                     {
-                        sectionHeader: '安璞資訊 Amber NetWork',
-                        description: 'React、React Native、Vue、Flutter',
+                        sectionHeader: 'VicOne',
+                        description: 'React, Node.js, C# .NET, PostgreSQL, AWS',
                         items: [
                             {
-                                title: 'Ubit',
+                                title: 'VicOne corporate website',
+                                projectUrl: 'https://vicone.com/',
+                                description: 'English / Chinese / Japanese, ~1,200 pages; Eleventy, in-house CMS, MCP, SEO/GEO, AWS',
+                            },
+                            {
+                                title: 'LAB R7 website',
+                                projectUrl: 'https://lab-r7.vicone.com/',
+                                description: 'Shares the CMS and build pipeline with vicone.com; Eleventy, Node.js',
+                            },
+                            {
+                                title: 'xNexus vehicle security platform',
+                                projectUrl: 'https://vicone.com/products/xnexus/',
+                                description: 'Product frontend; React, TypeScript, Nx monorepo',
+                            },
+                            {
+                                title: 'Robotic Hacking Community',
+                                projectUrl: 'https://robotichackingcommunity.com/',
+                                description: 'Community website',
+                            },
+                            {
+                                title: 'Physical AI Vulnerability Database',
+                                projectUrl:
+                                    'https://robotichackingcommunity.com/physical-ai-vulnerability-database.html',
+                                description: 'Search and filter explorer for vulnerability records',
+                            },
+                        ],
+                    },
+                    {
+                        sectionHeader: 'Amber Network',
+                        description: 'React, React Native, Vue, Flutter',
+                        items: [
+                            {
+                                title: 'Ubit Bitcoin wallet',
                                 projectUrl: 'https://ubitme.com/',
                                 description: 'Flutter',
                             },
                             {
-                                title: 'Game',
+                                title: 'Gaming platform (web and app)',
                                 // projectUrl: 'https://www.maike2020.com/wap/',
-                                description: 'React、React Native',
+                                description: 'React, React Native',
                             },
                             // {
                             //     title: '博貓遊戲APP',
@@ -122,75 +164,75 @@ const tw = {
                         ],
                     },
                     {
-                        sectionHeader: 'Teaches趣開課',
-                        description: 'React、React Native',
+                        sectionHeader: 'Teaches',
+                        description: 'React, Vue',
                         items: [
                             {
-                                title: 'Teaches Online teaching platform',
+                                title: 'Teaches online learning platform',
                                 projectUrl: 'https://teaches.cc/',
-                                description: 'React Web',
+                                description: 'React',
                             },
                             {
-                                title: 'Teaches Online teaching admin platform',
+                                title: 'Teaches admin dashboard',
                                 projectUrl: 'https://teaches.cc/admin/login',
-                                description: 'React Web',
+                                description: 'React',
                             },
                         ],
                     },
                     {
-                        sectionHeader: 'Cofit群健科技',
-                        description: 'React、React Native',
+                        sectionHeader: 'Cofit',
+                        description: 'React Native',
                         items: [
                             {
-                                title: 'Cofit - 我的專屬營養師',
+                                title: 'Cofit - My Personal Dietitian',
                                 projectUrl:
                                     'https://apps.apple.com/tw/app/cofit-%E6%88%91%E7%9A%84%E5%B0%88%E5%B1%AC%E7%87%9F%E9%A4%8A%E5%B8%AB/id1062498342',
-                                description: 'React Native',
+                                description: 'React Native, released on iOS and Android',
                             },
                             {
-                                title: 'CofitPro - 營養師專用版',
+                                title: 'CofitPro - For Dietitians',
                                 projectUrl:
                                     'https://apps.apple.com/tw/app/cofitpro-%E7%87%9F%E9%A4%8A%E5%B8%AB%E5%B0%88%E7%94%A8%E7%89%88/id1081798576',
-                                description: 'React Native',
+                                description: 'React Native, released on iOS and Android',
                             },
                             {
-                                title: '我的健身工廠 My Fitness Factory',
+                                title: 'My Fitness Factory',
                                 projectUrl:
                                     'https://apps.apple.com/tw/app/%E6%88%91%E7%9A%84%E5%81%A5%E8%BA%AB%E5%B7%A5%E5%BB%A0-my-fitness-factory/id1452984430',
-                                description: 'React Native',
+                                description: 'React Native, released on iOS and Android',
                             },
                             {
-                                title: 'Social commerce App',
+                                title: 'Social commerce app',
                                 projectUrl:
                                     'https://apps.apple.com/cn/app/%E5%AE%89%E6%8D%B7%E8%8E%89%E5%A8%9C/id1479806602',
-                                description: 'React Native',
+                                description: 'React Native, released on iOS and Android',
                             },
                         ],
                     },
                     {
-                        sectionHeader: 'Mitake三竹資訊',
-                        description: 'React、Node',
+                        sectionHeader: 'Mitake Information',
+                        description: 'React, Node.js',
                         items: [
                             {
-                                title: '玉山證券智慧下單',
+                                title: 'E.SUN Securities smart order',
                                 projectUrl:
                                     'https://www.esunsec.com.tw/event/smart-intro/index.html',
-                                description: 'React develop WebView',
+                                description: 'React (WebView)',
                             },
                             {
-                                title: '永豐證券行動下單',
+                                title: 'SinoPac Securities mobile trading',
                                 projectUrl: 'https://www.sinotrade.com.tw/ec/20161006/index.html',
-                                description: 'React develop WebView',
+                                description: 'React (WebView)',
                             },
                         ],
                     },
                     {
-                        sectionHeader: 'QNAP威聯通科技',
-                        description: 'Angular、Node',
+                        sectionHeader: 'QNAP Systems',
+                        description: 'Angular, Node.js',
                         items: [
                             {
-                                title: 'QNAP Solution',
-                                projectUrl: 'https://www.qnap.com/zh-tw/solution/',
+                                title: 'QNAP solutions',
+                                projectUrl: 'https://www.qnap.com/en/solution/',
                             },
                         ],
                     },
@@ -198,85 +240,103 @@ const tw = {
             },
             {
                 type: 'common-list',
-                title: 'Graduation',
+                title: 'Education',
                 icon: 'graduation',
                 items: [
                     {
                         title: 'National Kaohsiung University of Science and Technology',
-                        authority: 'Master of Information Management',
+                        authority: 'M.S. in Information Management',
                         // authorityWebSite: 'https://sample.edu',
-                        rightSide: '2012~2014',
+                        rightSide: '2012 - 2014',
                     },
                     {
                         title: 'National Kaohsiung University of Science and Technology',
-                        authority: 'Information Management',
+                        authority: 'B.S. in Information Management',
                         // authorityWebSite: 'https://sample.edu',
-                        rightSide: '2008~2012',
+                        rightSide: '2008 - 2012',
                     },
                 ],
             },
             {
                 type: 'tag-list',
-                title: 'Main skill',
+                title: 'Skills',
                 icon: 'rocket',
                 items: [
                     'React',
-                    'React Native',
-                    'Vue',
-                    'Flutter',
                     'Node.js',
-                    'Javascript',
+                    'C# .NET',
+                    'PostgreSQL',
+                    'AWS',
                     'TypeScript',
+                    'JavaScript',
+                    'Eleventy (11ty)',
+                    'Terraform',
+                    'Docker',
+                    'MCP',
+                    'AI Agent',
+                    'SEO/GEO',
+                    'Vue',
+                    'React Native',
+                    'Flutter',
+                    'Python',
+                    'Go',
                 ],
             },
             {
                 type: 'common-list',
-                title: 'Awards',
+                title: 'Awards & Media',
                 icon: 'comments',
                 items: [
                     {
-                        authority: '2010第15屆大專院校資訊服務創新競賽-公共服務應用創新組',
-                        authorityMeta: 'First',
+                        authority:
+                            '15th Innovative Information Service Competition for Colleges (2010), Public Service Innovation category',
+                        authorityMeta: '1st place',
                     },
                     {
-                        authority: '2010第15屆大專院校資訊服務創新競賽-資訊應用組',
-                        authorityMeta: '3rd',
+                        authority:
+                            '15th Innovative Information Service Competition for Colleges (2010), Information Application category',
+                        authorityMeta: '3rd place',
                     },
                     {
-                        authority: 'App star',
-                        authorityMeta: 'TV Live',
+                        authority: 'App Star developer competition',
+                        authorityMeta: 'Televised final',
                         authorityWebSite: 'https://www.youtube.com/watch?v=MsLMZ4-cP_Q',
                     },
                     {
-                        authority: 'TV media news interview reports',
-                        authorityMeta: 'Report project',
+                        authority: 'Business Next (數位時代) magazine, January 2011',
+                        authorityMeta: 'Featured project',
                     },
                     {
-                        authority: 'Imagine 2011 Windows phone 7',
-                        authorityMeta: 'Global rematch',
+                        authority: 'TV news coverage: CTS, Phoenix TV, CTi, EBC and others',
+                        authorityMeta: 'Featured project',
                     },
                     {
-                        authority: 'Imagine 2011 Software design group',
-                        authorityMeta: 'Taiwan Final',
+                        authority: 'Microsoft Imagine Cup 2011, Windows Phone 7 Design',
+                        authorityMeta: 'Global second round',
                     },
                     {
-                        authority: '2014企業架構與資訊科技國際研討會',
-                        authorityMeta: '使用 SBC 軟體架構整合 MVC 模式之研究',
+                        authority: 'Microsoft Imagine Cup 2011, Software Design',
+                        authorityMeta: 'Taiwan finalist',
+                    },
+                    {
+                        authority:
+                            '2014 International Conference on Enterprise Architecture and Information Technology',
+                        authorityMeta: 'Paper: Integrating the MVC Pattern with an SBC Software Architecture',
                     },
                 ],
             },
             {
                 type: 'common-list',
-                title: 'Language',
+                title: 'Languages',
                 icon: 'language',
                 items: [
                     {
-                        authority: 'Chinese',
-                        authorityMeta: 'Proficient',
+                        authority: 'Mandarin Chinese',
+                        authorityMeta: 'Native',
                     },
                     {
                         authority: 'English',
-                        authorityMeta: 'Medium',
+                        authorityMeta: 'Intermediate',
                     },
                 ],
             },
@@ -284,4 +344,4 @@ const tw = {
     },
 };
 
-export default tw;
+export default en;

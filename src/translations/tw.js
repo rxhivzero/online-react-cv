@@ -5,7 +5,7 @@ const tw = {
     cvData: {
         personalData: {
             name: '施凱中 Kai',
-            title: 'Senior Frontend Developer',
+            title: 'Senior Full Stack Engineer',
             image: image,
             contacts: [
                 { type: 'email', value: 'rxhivzero@gmail.com' },
@@ -23,7 +23,7 @@ const tw = {
                 type: 'text',
                 title: '個人簡介',
                 content:
-                    '擅長javascript、React、React Native、Vue、Flutter、Node.js\n專職前端Web、Mobile App開發',
+                    '資深全端工程師，具 12 年以上 Web 與 App 開發經驗。\n主力技術為 React、Node.js、C# .NET、PostgreSQL、AWS，也熟悉 Vue、React Native、Flutter。\n近期專注於 AI Agent 自動化架構、SEO/GEO 最佳化與大規模網站遷移。',
                 icon: 'usertie',
             },
             {
@@ -33,6 +33,16 @@ const tw = {
                 icon: 'archive',
                 items: [
                     {
+                        title: 'Sr. Full Stack Engineer',
+                        company: '維車資安 VicOne（趨勢科技子公司）',
+                        companyWebSite: 'https://vicone.com/',
+                        companyMeta: '',
+                        datesBetween: '2025.12 - 至今',
+                        descriptionTags: ['React', 'TypeScript', 'Node.js', 'C# .NET', 'PostgreSQL', 'AWS', 'Eleventy', 'MCP'],
+                        description:
+                            '負責趨勢科技子公司 VicOne 官方網站與 LAB R7 網站的全端開發與維運，主導舊站（ASP.NET／SQL Server）遷移至自建 CMS＋靜態網站的新架構，並參與汽車與 Physical AI 雲端資安平台開發。\n自建多語系 CMS：以 React、Node.js／Express、PostgreSQL 開發，支援英、中、日三語系，管理文章、標籤、作者、合作夥伴、資源與 301 轉址，VicOne 與 LAB R7 兩站共用同一後台。\nAI 與 GEO 最佳化：為 CMS 建置 MCP Server，讓 AI Agent 能直接讀取與修改文章；存檔前自動 SEO／GEO 檢查、標記 AI 文章來源；後台管理 llms.txt 與 JSON-LD 結構化資料。\n靜態網站與自動發佈：以 Eleventy 產生約 1,200 頁的三語系網站，後台一鍵觸發 EventBridge → Lambda → EKS 建置工作，部署至 S3／Amplify。\n建置效能最佳化：完整建置從 18 秒縮短至 6 秒，Docker image 的 npm 層從 352MB 縮小到約 30MB，並整併 CI 流程減少排隊時間。\n網站健檢與遷移：開發 site-audit 工具自動檢查 301／404 與轉址鏈；規劃三階段遷移（內容 → 核心頁面 → 全站），將資料從 SQL Server 搬遷至 PostgreSQL，協調工程、行銷與在地化團隊。\n其他：為 ASP.NET（C#）舊官網建立 GitHub Actions 自動部署；參與 xNexus 等產品前端開發（React、TypeScript、Nx monorepo）；開發 Robotic Hacking Community 網站與 Physical AI 漏洞資料庫查詢頁。\n技術：React、TypeScript、Eleventy、Node.js、C# ASP.NET、PostgreSQL、AWS（EKS、Lambda、EventBridge、S3、Amplify）、Terraform、Helm、Docker、GitHub Actions、MCP、Claude Code，並以 Python、Go 開發輔助工具。',
+                    },
+                    {
                         title: '資深前端工程師',
                         company: '安璞資訊 Amber NetWork',
                         companyWebSite: '',
@@ -40,7 +50,7 @@ const tw = {
                         datesBetween: '2021.02 - 2024.11',
                         descriptionTags: ['React', 'React Native', 'Vue', 'Flutter'],
                         description:
-                            '使用React開發Web與React Native開發app\n使用Flutter開發多平台應用\n使用Vue開發行銷網頁\n主要開發比特幣錢包、遊戲平台WEB與APP',
+                            '以 React 開發 Web、React Native 開發 App。\n以 Flutter 開發跨平台應用（iOS、Android、Web）。\n以 Vue 開發行銷與品牌網站。\n主要產品為比特幣錢包與遊戲平台（Web 與 App）。',
                     },
                     {
                         title: '前端主管',
@@ -50,7 +60,7 @@ const tw = {
                         datesBetween: '2020.03 - 2020.11',
                         descriptionTags: ['React', 'Vue'],
                         description:
-                            '主要開發教學應用平台、線上開課、募資讓使用者購買課程\n包含前台與使用者管理後台',
+                            '帶領 5~8 人前端團隊，開發線上教學平台的前台與管理後台，包含課程展示、開課募資與購課付款流程。\n負責 Code Review，並制定前端開發規範（程式風格、元件規範、Git 流程）。\n主導前端架構設計與技術決策，規劃 React 與 Vue 專案架構。',
                     },
                     {
                         title: '資深前端工程師',
@@ -60,17 +70,17 @@ const tw = {
                         datesBetween: '2018.03 - 2020.03',
                         descriptionTags: ['React', 'React Native'],
                         description:
-                            '使用React Native開發app與React開發Web\n主要開發健康紀錄、即時訊息、照片、影片社群、電商等功能\n包含Apple、Google雙平台上架、CodePush更新以及微信、綠界等支付前端串接與錯誤處理',
+                            '以 React Native 開發 App、React 開發 Web。\n開發健康紀錄、即時訊息、照片與影片社群、電商等功能。\n負責 App Store 與 Google Play 雙平台上架、CodePush 熱更新，以及微信支付、綠界金流的前端串接與錯誤處理。',
                     },
                     {
                         title: '資深前端工程師',
                         company: '邦南國際',
                         companyWebSite: '',
                         companyMeta: '',
-                        datesBetween: '2017.03 - 2018.02',
+                        datesBetween: '2017.02 - 2018.02',
                         descriptionTags: ['React', 'React Native', 'Node.js'],
                         description:
-                            '使用React Native開發app與React 開發Web\n主要開發柬埔寨交易所證券、期權交易、虛擬貨幣交易等功能\n包含股票技術分析、圖表、socket即時報價與交易',
+                            '以 React Native 開發 App、React 開發 Web，服務柬埔寨交易所。\n開發證券、期權與虛擬貨幣交易功能。\n實作股票技術分析圖表，以及 WebSocket 即時報價與下單。',
                     },
                     {
                         title: '軟體研發工程師',
@@ -80,7 +90,7 @@ const tw = {
                         datesBetween: '2015.06 - 2017.02',
                         descriptionTags: ['React', 'Node.js'],
                         description:
-                            '使用React 開發Web與node.js開發後台系統，App部分使用Web View\n主要開發證券、期權交易、股票資料分析等功能',
+                            '以 React 開發 Web、Node.js 開發後台系統，App 端以 WebView 嵌入。\n開發證券與期權交易、股票資料分析等功能。',
                     },
                     {
                         title: '軟體研發工程師',
@@ -90,16 +100,48 @@ const tw = {
                         datesBetween: '2014.10 - 2015.05',
                         descriptionTags: ['Angular', 'Node.js'],
                         description:
-                            '使用Angular 開發Web與Node.js、PHP開發後端\n主要開發Nas數位看板前後台系統',
+                            '以 Angular 開發前端，Node.js、PHP 開發後端。\n開發 NAS 數位看板產品的前台與管理後台。',
                     },
                 ],
             },
             {
                 type: 'projects-list',
                 title: '專案經歷',
-                description: '線上專案',
+                description: '已上線專案',
                 icon: 'tasks',
                 groups: [
+                    {
+                        sectionHeader: '維車資安 VicOne',
+                        description: 'React、Node.js、C# .NET、PostgreSQL、AWS',
+                        items: [
+                            {
+                                title: 'VicOne 官方網站',
+                                projectUrl: 'https://vicone.com/',
+                                description: '英／中／日三語系、約 1,200 頁；Eleventy、自建 CMS、MCP、SEO/GEO、AWS',
+                            },
+                            {
+                                title: 'LAB R7 網站',
+                                projectUrl: 'https://lab-r7.vicone.com/',
+                                description: '與 VicOne 官網共用 CMS 與建置流程；Eleventy、Node.js',
+                            },
+                            {
+                                title: 'xNexus 車聯網資安平台',
+                                projectUrl: 'https://vicone.com/products/xnexus/',
+                                description: '產品前端開發；React、TypeScript、Nx monorepo',
+                            },
+                            {
+                                title: 'Robotic Hacking Community',
+                                projectUrl: 'https://robotichackingcommunity.com/',
+                                description: '社群網站',
+                            },
+                            {
+                                title: 'Physical AI 漏洞資料庫',
+                                projectUrl:
+                                    'https://robotichackingcommunity.com/physical-ai-vulnerability-database.html',
+                                description: '漏洞資料查詢與篩選頁',
+                            },
+                        ],
+                    },
                     {
                         sectionHeader: '安璞資訊 Amber NetWork',
                         description: 'React、React Native、Vue、Flutter',
@@ -117,7 +159,7 @@ const tw = {
                     },
                     {
                         sectionHeader: 'Teaches趣開課',
-                        description: 'React、React Native',
+                        description: 'React、Vue',
                         items: [
                             {
                                 title: 'Teaches趣開課線上教學平台',
@@ -125,7 +167,7 @@ const tw = {
                                 description: 'React',
                             },
                             {
-                                title: 'Teaches 趣開課管理介面',
+                                title: 'Teaches趣開課管理後台',
                                 projectUrl: 'https://teaches.cc/admin/login',
                                 description: 'React',
                             },
@@ -139,31 +181,31 @@ const tw = {
                                 title: 'Cofit - 我的專屬營養師',
                                 projectUrl:
                                     'https://apps.apple.com/tw/app/cofit-%E6%88%91%E7%9A%84%E5%B0%88%E5%B1%AC%E7%87%9F%E9%A4%8A%E5%B8%AB/id1062498342',
-                                description: 'React Native開發APP，雙平台上架',
+                                description: 'React Native 開發，iOS／Android 雙平台上架',
                             },
                             {
                                 title: 'CofitPro - 營養師專用版',
                                 projectUrl:
                                     'https://apps.apple.com/tw/app/cofitpro-%E7%87%9F%E9%A4%8A%E5%B8%AB%E5%B0%88%E7%94%A8%E7%89%88/id1081798576',
-                                description: 'React Native開發APP，雙平台上架',
+                                description: 'React Native 開發，iOS／Android 雙平台上架',
                             },
                             {
                                 title: '我的健身工廠 My Fitness Factory',
                                 projectUrl:
                                     'https://apps.apple.com/tw/app/%E6%88%91%E7%9A%84%E5%81%A5%E8%BA%AB%E5%B7%A5%E5%BB%A0-my-fitness-factory/id1452984430',
-                                description: 'React Native開發APP，雙平台上架',
+                                description: 'React Native 開發，iOS／Android 雙平台上架',
                             },
                             {
                                 title: '社交電商App',
                                 projectUrl:
                                     'https://apps.apple.com/cn/app/%E5%AE%89%E6%8D%B7%E8%8E%89%E5%A8%9C/id1479806602',
-                                description: 'React Native開發APP，雙平台上架',
+                                description: 'React Native 開發，iOS／Android 雙平台上架',
                             },
                         ],
                     },
                     {
                         sectionHeader: 'Mitake三竹資訊',
-                        description: 'React、Node',
+                        description: 'React、Node.js',
                         items: [
                             {
                                 title: '玉山證券智慧下單',
@@ -180,7 +222,7 @@ const tw = {
                     },
                     {
                         sectionHeader: 'QNAP威聯通科技',
-                        description: 'Angular、Node',
+                        description: 'Angular、Node.js',
                         items: [
                             {
                                 title: 'QNAP解決方案產品',
@@ -197,15 +239,15 @@ const tw = {
                 items: [
                     {
                         title: '國立高雄科技大學',
-                        authority: '資管系碩士班',
+                        authority: '資訊管理系 碩士',
                         // authorityWebSite: 'https://sample.edu',
-                        rightSide: '2012~2014',
+                        rightSide: '2012 - 2014',
                     },
                     {
                         title: '國立高雄科技大學',
-                        authority: '資管系',
+                        authority: '資訊管理系 學士',
                         // authorityWebSite: 'https://sample.edu',
-                        rightSide: '2008~2012',
+                        rightSide: '2008 - 2012',
                     },
                 ],
             },
@@ -215,12 +257,23 @@ const tw = {
                 icon: 'rocket',
                 items: [
                     'React',
-                    'React Native',
-                    'Vue',
-                    'Flutter',
                     'Node.js',
-                    'Javascript',
+                    'C# .NET',
+                    'PostgreSQL',
+                    'AWS',
                     'TypeScript',
+                    'JavaScript',
+                    'Eleventy (11ty)',
+                    'Terraform',
+                    'Docker',
+                    'MCP',
+                    'AI Agent',
+                    'SEO/GEO',
+                    'Vue',
+                    'React Native',
+                    'Flutter',
+                    'Python',
+                    'Go',
                 ],
             },
             {
@@ -229,37 +282,37 @@ const tw = {
                 icon: 'comments',
                 items: [
                     {
-                        authority: '2010第15屆大專院校資訊服務創新競賽-公共服務應用創新組',
+                        authority: '2010 第 15 屆大專院校資訊服務創新競賽：公共服務應用創新組',
                         authorityMeta: '第一名',
                     },
                     {
-                        authority: '2010第15屆大專院校資訊服務創新競賽-資訊應用組',
+                        authority: '2010 第 15 屆大專院校資訊服務創新競賽：資訊應用組',
                         authorityMeta: '第三名',
                     },
                     {
-                        authority: 'App star 高手爭霸戰',
+                        authority: 'App Star 高手爭霸戰',
                         authorityMeta: '電視決選',
                         authorityWebSite: 'https://www.youtube.com/watch?v=MsLMZ4-cP_Q',
                     },
                     {
-                        authority: '數位時代2011年1月刊報導作品',
-                        authorityMeta: '報導作品',
+                        authority: '《數位時代》2011 年 1 月號',
+                        authorityMeta: '作品獲報導',
                     },
                     {
-                        authority: '電視媒體:華視、鳳凰衛視、中天、東森等新聞採訪報導',
-                        authorityMeta: '報導作品',
+                        authority: '華視、鳳凰衛視、中天、東森等電視新聞採訪',
+                        authorityMeta: '作品獲報導',
                     },
                     {
-                        authority: 'Imagine 2011 微軟潛能創意盃 Windows phone 7設計組',
+                        authority: '2011 微軟潛能創意盃 Imagine Cup：Windows Phone 7 設計組',
                         authorityMeta: '入圍全球複賽',
                     },
                     {
-                        authority: 'Imagine 2011 微軟潛能創意盃 軟體設計組',
+                        authority: '2011 微軟潛能創意盃 Imagine Cup：軟體設計組',
                         authorityMeta: '入圍台灣區決賽',
                     },
                     {
                         authority: '2014企業架構與資訊科技國際研討會',
-                        authorityMeta: '使用 SBC 軟體架構整合 MVC 模式之研究',
+                        authorityMeta: '發表論文：使用 SBC 軟體架構整合 MVC 模式之研究',
                     },
                 ],
             },
@@ -270,7 +323,7 @@ const tw = {
                 items: [
                     {
                         authority: '中文',
-                        authorityMeta: '精通',
+                        authorityMeta: '母語',
                     },
                     {
                         authority: '英文',
