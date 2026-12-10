@@ -37,9 +37,18 @@ const en = {
                         companyWebSite: 'https://vicone.com/',
                         companyMeta: '',
                         datesBetween: '2025.12 - Present',
-                        descriptionTags: ['React', 'TypeScript', 'Node.js', 'C# .NET', 'PostgreSQL', 'AWS', 'Eleventy', 'MCP'],
+                        descriptionTags: [
+                            'React',
+                            'TypeScript',
+                            'Node.js',
+                            'C# .NET',
+                            'PostgreSQL',
+                            'AWS',
+                            'Eleventy',
+                            'MCP',
+                        ],
                         description:
-                            'Full stack development and operation of the [VicOne corporate website](https://vicone.com/) and the [LAB R7 website](https://lab-r7.vicone.com/) for VicOne, a Trend Micro subsidiary. Led the migration from the legacy ASP.NET / SQL Server site to an in-house CMS and static site architecture, and contributed to the [automotive & Physical AI cloud security platform](https://vicone.com/).\nIn-house multilingual CMS: built with React, Node.js / Express and PostgreSQL; supports English, Chinese and Japanese and manages articles, tags, authors, partners, resources and 301 redirects, with one back office serving both VicOne and LAB R7.\nClaude Skills & AI agents: built an MCP server for the CMS (10+ tools) and Claude Skills such as /seo-skill, /geo-skill and /publish-article-skill, so AI agents can operate the back office through MCP.\nAI-assisted publishing: paste an external article URL and an AI agent scrapes the content, drafts the title, summary and hero image, maps tags and authors, and creates the article, then a one-click build deploys it.\nAutomated SEO & GEO monitoring: pre-save SEO/GEO checks on every article; AI generates llms.txt and JSON-LD structured data from site content; a site-audit tool scans sitemap coverage, orphan pages, broken links and redirect chains.\nStatic site & automated publishing: Eleventy generates a ~1,200-page trilingual site; a one-click build in the back office runs EventBridge → Lambda → an EKS build job and deploys to S3 / Amplify.\nBuild performance: cut full builds from 18s to 6s, shrank the Docker image npm layer from 352 MB to about 30 MB.\nCI/CD: built GitHub Actions CI/CD for the new website (CMS and static site) to automate builds, Docker image packaging and deployment, consolidating CI jobs to cut queue time; also brought GitHub Actions automated deployment to the legacy ASP.NET (C#) site.\nWebsite migration: planned a three-phase migration (content → core pages → full site) from SQL Server to PostgreSQL, writing the data migration scripts in Python and coordinating engineering, marketing and localization teams.\nxNexus automotive security platform: contributed to the frontend of [xNexus](https://vicone.com/products/xnexus/), VicOne\'s vehicle security operations center (VSOC) platform that helps automakers monitor security events across connected fleets and detect, investigate and respond to anomalies; built with React, TypeScript and an Nx monorepo, including multilingual UI work.\nAlso: developed internal CLI tools in Go; built the [Robotic Hacking Community website](https://robotichackingcommunity.com/) and its [Physical AI vulnerability database](https://robotichackingcommunity.com/physical-ai-vulnerability-database.html).\nTech: React, TypeScript, Eleventy, Node.js, C# ASP.NET, PostgreSQL, AWS (EKS, Lambda, EventBridge, S3, Amplify), Terraform, Helm, Docker, GitHub Actions, MCP, Claude Code, Python, Go.',
+                            "Full stack development and operation of the [VicOne corporate website](https://vicone.com/) and the [LAB R7 website](https://lab-r7.vicone.com/) for VicOne, a Trend Micro subsidiary. Led the migration from the legacy ASP.NET / SQL Server site to an in-house CMS and static site architecture, and contributed to the [automotive & Physical AI cloud security platform](https://vicone.com/).\nIn-house multilingual CMS: built with React, Node.js / Express and PostgreSQL; supports English, Chinese and Japanese and manages articles, tags, authors, partners, resources and 301 redirects, with one back office serving both VicOne and LAB R7.\nClaude Skills & AI agents: built an MCP server for the CMS (10+ tools) and Claude Skills such as /seo-skill, /geo-skill and /publish-article-skill, so AI agents can operate the back office through MCP.\nAI-assisted publishing: paste an external article URL and an AI agent scrapes the content, drafts the title, summary and hero image, maps tags and authors, and creates the article, then a one-click build deploys it.\nAutomated SEO & GEO monitoring: pre-save SEO/GEO checks on every article; AI generates llms.txt and JSON-LD structured data from site content; a site-audit tool scans sitemap coverage, orphan pages, broken links and redirect chains.\nStatic site & automated publishing: Eleventy generates a ~1,200-page trilingual site; a one-click build in the back office runs EventBridge → Lambda → an EKS build job and deploys to S3 / Amplify.\nBuild performance: cut full builds from 180s to 30s, shrank the Docker image npm layer from 352 MB to about 30 MB.\nCI/CD: built GitHub Actions CI/CD for the new website (CMS and static site) to automate builds, Docker image packaging and deployment, consolidating CI jobs to cut queue time; also brought GitHub Actions automated deployment to the legacy ASP.NET (C#) site.\nWebsite migration: planned a three-phase migration (content → core pages → full site) from SQL Server to PostgreSQL, writing the data migration scripts in Python and coordinating engineering, marketing and localization teams.\nxNexus automotive security platform: contributed to the frontend of [xNexus](https://vicone.com/products/xnexus/), VicOne's vehicle security operations center (VSOC) platform that helps automakers monitor security events across connected fleets and detect, investigate and respond to anomalies; built with React, TypeScript and an Nx monorepo, including multilingual UI work.\nAlso: developed internal CLI tools in Go; built the [Robotic Hacking Community website](https://robotichackingcommunity.com/) and its [Physical AI vulnerability database](https://robotichackingcommunity.com/physical-ai-vulnerability-database.html).\nTech: React, TypeScript, Eleventy, Node.js, C# ASP.NET, PostgreSQL, AWS (EKS, Lambda, EventBridge, S3, Amplify), Terraform, Helm, Docker, GitHub Actions, MCP, Claude Code, Python, Go.",
                     },
                     {
                         title: 'Senior Frontend Engineer',
@@ -116,12 +125,14 @@ const en = {
                             {
                                 title: 'VicOne corporate website',
                                 projectUrl: 'https://vicone.com/',
-                                description: 'English / Chinese / Japanese, ~1,200 pages; Eleventy, in-house CMS, MCP, SEO/GEO, AWS',
+                                description:
+                                    'English / Chinese / Japanese, ~1,200 pages; Eleventy, in-house CMS, MCP, SEO/GEO, AWS',
                             },
                             {
                                 title: 'LAB R7 website',
                                 projectUrl: 'https://lab-r7.vicone.com/',
-                                description: 'Shares the CMS and build pipeline with vicone.com; Eleventy, Node.js',
+                                description:
+                                    'Shares the CMS and build pipeline with vicone.com; Eleventy, Node.js',
                             },
                             {
                                 title: 'xNexus vehicle security platform',
@@ -148,12 +159,14 @@ const en = {
                             {
                                 title: 'Ubit Bitcoin wallet',
                                 projectUrl: 'https://ubitme.com/',
-                                description: 'Crypto payment wallet: send / receive, QR payments, multi-currency with exchange rates, KYC; Flutter, cross-platform (iOS / Android / web)',
+                                description:
+                                    'Crypto payment wallet: send / receive, QR payments, multi-currency with exchange rates, KYC; Flutter, cross-platform (iOS / Android / web)',
                             },
                             {
                                 title: 'Gaming platform (web and app)',
                                 // projectUrl: 'https://www.maike2020.com/wap/',
-                                description: 'Web in React, iOS / Android apps in React Native; third-party payment integration',
+                                description:
+                                    'Web in React, iOS / Android apps in React Native; third-party payment integration',
                             },
                             // {
                             //     title: '博貓遊戲APP',
@@ -320,7 +333,8 @@ const en = {
                     {
                         authority:
                             '2014 International Conference on Enterprise Architecture and Information Technology',
-                        authorityMeta: 'Paper: Integrating the MVC Pattern with an SBC Software Architecture',
+                        authorityMeta:
+                            'Paper: Integrating the MVC Pattern with an SBC Software Architecture',
                     },
                 ],
             },
