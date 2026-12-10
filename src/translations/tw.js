@@ -131,7 +131,7 @@ const tw = {
                             {
                                 title: 'Robotic Hacking Community',
                                 projectUrl: 'https://robotichackingcommunity.com/',
-                                description: '社群網站',
+                                description: 'Hacking 社群網站',
                             },
                             {
                                 title: 'Physical AI 漏洞資料庫',

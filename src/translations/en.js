@@ -131,7 +131,7 @@ const en = {
                             {
                                 title: 'Robotic Hacking Community',
                                 projectUrl: 'https://robotichackingcommunity.com/',
-                                description: 'Community website',
+                                description: 'Hacking community website',
                             },
                             {
                                 title: 'Physical AI Vulnerability Database',
