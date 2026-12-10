@@ -124,6 +124,33 @@ hr {
     margin: 0.5rem 0;
 }
 
+.description,
+.descriptionSummary {
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.description .descriptionSummary {
+    margin-bottom: 0.4rem !important;
+}
+
+.descriptionList {
+    margin-top: 0 !important;
+    margin-left: 1.25em !important;
+
+    li {
+        margin-bottom: 0.3rem;
+    }
+
+    li + li {
+        margin-top: 0 !important;
+    }
+
+    strong {
+        color: hsl(0, 0%, 21%);
+    }
+}
+
 @media print {
     .sectionContainer {
         padding: 0px;

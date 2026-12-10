@@ -3,8 +3,8 @@ import mergeClass from 'classnames';
 import Section from './Section';
 import BulmaCSS from '@src/bulma.module.scss';
 
-export const PureTagList = ({ tags = [], tagClass }) => (
-    <div className={mergeClass(BulmaCSS.tags, BulmaCSS['are-medium'])}>
+export const PureTagList = ({ tags = [], tagClass, size = 'medium' }) => (
+    <div className={mergeClass(BulmaCSS.tags, size === 'medium' && BulmaCSS['are-medium'])}>
         {tags.map((tag, index) => {
             return (
                 <div key={index} className={mergeClass(BulmaCSS.tag, BulmaCSS[tagClass])}>

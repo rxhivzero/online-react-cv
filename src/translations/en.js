@@ -50,7 +50,7 @@ const en = {
                         datesBetween: '2021.02 - 2024.11',
                         descriptionTags: ['React', 'React Native', 'Vue', 'Flutter'],
                         description:
-                            'Built web apps with React and mobile apps with React Native.\nDeveloped cross-platform apps (iOS, Android, Web) with Flutter.\nBuilt marketing and brand sites with Vue.\nMain products: a Bitcoin wallet and a gaming platform (web and app).',
+                            'Built web apps with React and mobile apps with React Native.\nDeveloped cross-platform apps (iOS, Android, Web) with Flutter.\nBuilt marketing and brand sites with Vue.\nShipped a Bitcoin wallet and a gaming platform (web and app).',
                     },
                     {
                         title: 'Frontend Lead',

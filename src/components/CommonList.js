@@ -6,6 +6,46 @@ import Section from './Section';
 import { getFixedUrl } from '../utils';
 import { PureTagList } from './TagsList';
 
+// "標籤：內容" or "Label: content" → bold label; English needs ": " so URLs are not split.
+const LABEL_RE = /^([^：:]{1,40}?)(：|: )(.+)$/;
+
+const renderLine = (line) => {
+    const match = line.match(LABEL_RE);
+    if (!match) return line;
+    return (
+        <>
+            <strong>{match[1]}</strong>
+            {match[2]}
+            {match[3]}
+        </>
+    );
+};
+
+// First line is the summary, the remaining lines become a bullet list.
+const Description = ({ text }) => {
+    if (!text) return null;
+    const lines = String(text)
+        .split('\n')
+        .map((line) => line.trim())
+        .filter(Boolean);
+    if (lines.length <= 1) {
+        return <p className={Styles.descriptionSummary}>{lines[0]}</p>;
+    }
+    // Only treat the first line as a summary when the bullets below it are labelled.
+    const hasLabels = lines.slice(1).some((line) => LABEL_RE.test(line));
+    const [summary, ...highlights] = hasLabels ? lines : [null, ...lines];
+    return (
+        <div className={Styles.description}>
+            {summary && <p className={Styles.descriptionSummary}>{summary}</p>}
+            <ul className={Styles.descriptionList}>
+                {highlights.map((line, index) => (
+                    <li key={index}>{renderLine(line)}</li>
+                ))}
+            </ul>
+        </div>
+    );
+};
+
 export default class CommonList extends React.Component {
     render() {
         const { title, description, icon, items, xtraClassName } = this.props;
@@ -89,10 +129,11 @@ export default class CommonList extends React.Component {
                                             <PureTagList
                                                 tags={descriptionTags}
                                                 tagClass="is-info"
+                                                size="normal"
                                             />
                                         </div>
                                     )}
-                                    {description}
+                                    <Description text={description} />
                                 </div>
                             </div>
                         );
