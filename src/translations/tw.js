@@ -23,7 +23,7 @@ const tw = {
                 type: 'text',
                 title: '個人簡介',
                 content:
-                    '資深全端工程師，具 12 年以上 Web 與 App 開發經驗。\n主力技術為 React、Node.js、C# .NET、PostgreSQL、AWS，也熟悉 Vue、React Native、Flutter。\n近期專注於 AI Agent 自動化架構、SEO/GEO 最佳化與大規模網站遷移。',
+                    '資深全端工程師，具 12 年以上 Web 與 App 開發經驗。\n主力技術為 React、Node.js、C# .NET、PostgreSQL、AWS，也熟悉 Vue、React Native、Flutter。\n近期專注於 AI Agent 自動化架構與 SEO/GEO 最佳化。',
                 icon: 'usertie',
             },
             {

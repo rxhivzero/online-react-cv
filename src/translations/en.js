@@ -23,7 +23,7 @@ const en = {
                 type: 'text',
                 title: 'Summary',
                 content:
-                    'Senior full stack engineer with 12+ years of experience building web and mobile applications.\nCore stack: React, Node.js, C# .NET, PostgreSQL and AWS, with hands-on experience in Vue, React Native and Flutter.\nCurrently focused on AI agent automation, SEO/GEO optimization and large-scale website migration.',
+                    'Senior full stack engineer with 12+ years of experience building web and mobile applications.\nCore stack: React, Node.js, C# .NET, PostgreSQL and AWS, with hands-on experience in Vue, React Native and Flutter.\nCurrently focused on AI agent automation and SEO/GEO optimization.',
                 icon: 'usertie',
             },
             {
